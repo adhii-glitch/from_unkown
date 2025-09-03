@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery - Amul & Adhiiiii</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="gallery-page">
+  <script> if (!sessionStorage.getItem('isLoggedIn')) { window.location.href = 'index.html'; } </script>
+
+  <h2>Our Memories 💞</h2>
+
+  <div class="gallery">
+    <img src="assets/photo1.jpg" alt="My Amul" onclick="openLetter()"/>
+    <video autoplay loop muted playsinline onclick="openLetter()"><source src="assets/video1.mp4" type="video/mp4"></video>
+    <video autoplay loop muted playsinline onclick="openLetter()"><source src="assets/video2.mp4" type="video/mp4"></video>
+    <video autoplay loop muted playsinline onclick="openLetter()"><source src="assets/video3.mp4" type="video/mp4"></video>
+    <video autoplay loop muted playsinline onclick="openLetter()"><source src="assets/video4.mp4" type="video/mp4"></video>
+  </div>
+
+  <div id="letterPopup" class="popup">
+    <div class="popup-content">
+      <div class="bg-blur"></div>
+      <div class="letter-text">
+        <p>
+          Hey Amul,<br><br>
+          From the very first day we spoke, you weren’t just someone I liked…<br>
+          You became my best friend,<br>
+          my secret keeper,<br>
+          my constant support,<br>
+          and the smile I never knew I was missing.<br><br>
+          You call me “Adhiiiii” — stretching my name with love,<br>
+          and every time you say it,<br>
+          I feel like I belong.<br><br>
+          In this friendship, I found laughter, comfort, and trust.<br>
+          In this love, I’ve found something even deeper —<br>
+          a connection that words can barely describe.<br><br>
+          I don’t want to lose either.<br>
+          Not the friendship,<br>
+          not the love,<br>
+          not you.<br><br>
+          So today, I want to ask you something with all my heart:<br>
+          <b>Will you be mine — not just as my best friend, but as my forever?</b><br><br>
+          Let’s turn this friendship into the most beautiful story.<br>
+          Let’s build something that lasts —<br>
+          with laughter, with love, with us.<br><br>
+          <b>Just Amul and Adhiiiii, forever…</b>
+        </p>
+
+        <button id="nikiiiBtn" class="btn btn-outline">By Nikiii 💕</button>
+        <div id="responseBox" class="response-box">
+          <textarea id="nikiiiResponse" placeholder="Write your reply here..." rows="4" cols="40"></textarea><br>
+          <button class="btn" onclick="saveResponse()">Submit</button>
+        </div>
+        <div id="savedResponse" class="saved-response"></div>
+      </div>
+      <span class="close" onclick="closeLetter()">&times;</span>
+    </div>
+  </div>
+
+  <footer>Made with 💖 by Your Adhiiiii for My Amul</footer>
+  <script src="script.js"></script>
+</body>
+</html>
